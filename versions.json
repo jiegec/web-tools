@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-11-23T13:12:25Z",
+  "checked_at": "2026-11-30T13:58:46Z",
   "apps": {
     "wordcraft": {
-      "version": "v0.18.1",
-      "released": "2026-11-12T00:04:47Z",
-      "release_url": "https://github.com/storytold/wordcraft/releases/tag/v0.18.1",
-      "web_zip": "https://github.com/storytold/wordcraft/releases/download/v0.18.1/wordcraft-web-0.18.1.zip"
+      "version": "v0.19.1",
+      "released": "2026-11-25T19:29:33Z",
+      "release_url": "https://github.com/storytold/wordcraft/releases/tag/v0.19.1",
+      "web_zip": "https://github.com/storytold/wordcraft/releases/download/v0.19.1/wordcraft-web-0.19.1.zip"
     },
     "photocraft": {
       "version": "v0.23.1",
@@ -14,52 +14,52 @@
       "web_zip": "https://github.com/storytold/photocraft/releases/download/v0.23.1/photocraft-web-0.23.1.zip"
     },
     "deckcraft": {
-      "version": "v0.18.1",
-      "released": "2026-11-12T00:07:42Z",
-      "release_url": "https://github.com/storytold/deckcraft/releases/tag/v0.18.1",
-      "web_zip": "https://github.com/storytold/deckcraft/releases/download/v0.18.1/deckcraft-web-0.18.1.zip"
+      "version": "v0.20.0",
+      "released": "2026-11-28T20:55:59Z",
+      "release_url": "https://github.com/storytold/deckcraft/releases/tag/v0.20.0",
+      "web_zip": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-web-0.20.0.zip"
     },
     "gridcraft": {
-      "version": "v0.19.1",
-      "released": "2026-11-12T00:06:29Z",
-      "release_url": "https://github.com/storytold/gridcraft/releases/tag/v0.19.1",
-      "web_zip": "https://github.com/storytold/gridcraft/releases/download/v0.19.1/gridcraft-web-0.19.1.zip"
+      "version": "v0.20.0",
+      "released": "2026-11-29T04:23:55Z",
+      "release_url": "https://github.com/storytold/gridcraft/releases/tag/v0.20.0",
+      "web_zip": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-web-0.20.0.zip"
     },
     "pdfcraft": {
-      "version": "v0.22.0",
-      "released": "2026-11-23T03:45:29Z",
-      "release_url": "https://github.com/storytold/pdfcraft/releases/tag/v0.22.0",
-      "web_zip": "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-web-0.22.0.zip"
+      "version": "v0.23.0",
+      "released": "2026-11-30T09:17:23Z",
+      "release_url": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.0",
+      "web_zip": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-web-0.23.0.zip"
     },
     "lightcraft": {
-      "version": "v0.21.1",
-      "released": "2026-11-12T05:08:23Z",
-      "release_url": "https://github.com/storytold/lightcraft/releases/tag/v0.21.1",
-      "web_zip": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-web-0.21.1.zip"
+      "version": "v0.22.0",
+      "released": "2026-11-28T21:39:38Z",
+      "release_url": "https://github.com/storytold/lightcraft/releases/tag/v0.22.0",
+      "web_zip": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-web-0.22.0.zip"
     },
     "filmcraft": {
-      "version": "v0.20.1",
-      "released": "2026-11-12T00:26:09Z",
-      "release_url": "https://github.com/storytold/filmcraft/releases/tag/v0.20.1",
-      "web_zip": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-web-0.20.1.zip"
+      "version": "v0.21.0",
+      "released": "2026-11-28T22:33:36Z",
+      "release_url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.0",
+      "web_zip": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-web-0.21.0.zip"
     },
     "cadcraft": {
-      "version": "v0.20.1",
-      "released": "2026-11-12T00:23:37Z",
-      "release_url": "https://github.com/storytold/cadcraft/releases/tag/v0.20.1",
-      "web_zip": "https://github.com/storytold/cadcraft/releases/download/v0.20.1/cadcraft-web-0.20.1.zip"
+      "version": "v0.21.0",
+      "released": "2026-11-28T21:31:59Z",
+      "release_url": "https://github.com/storytold/cadcraft/releases/tag/v0.21.0",
+      "web_zip": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-web-0.21.0.zip"
     },
     "solidcraft": {
-      "version": "v0.47.0",
-      "released": "2026-11-23T01:35:43Z",
-      "release_url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.47.0",
-      "web_zip": "https://github.com/tangency-labs/solidcraft/releases/download/v0.47.0/solidcraft-web-0.47.0.zip"
+      "version": "v0.52.0",
+      "released": "2026-11-29T03:45:03Z",
+      "release_url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.52.0",
+      "web_zip": "https://github.com/tangency-labs/solidcraft/releases/download/v0.52.0/solidcraft-web-0.52.0.zip"
     },
     "soundcraft": {
-      "version": "v0.20.1",
-      "released": "2026-11-12T00:57:13Z",
-      "release_url": "https://github.com/storytold/soundcraft/releases/tag/v0.20.1",
-      "web_zip": "https://github.com/storytold/soundcraft/releases/download/v0.20.1/soundcraft-web-0.20.1.zip"
+      "version": "v0.21.0",
+      "released": "2026-11-29T07:39:09Z",
+      "release_url": "https://github.com/storytold/soundcraft/releases/tag/v0.21.0",
+      "web_zip": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-web-0.21.0.zip"
     },
     "materialcraft": {
       "version": "v0.4.1",
@@ -68,10 +68,10 @@
       "web_zip": "https://github.com/storytold/materialcraft/releases/download/v0.4.1/materialcraft-web-0.4.1.zip"
     },
     "designcraft": {
-      "version": "v0.20.1",
-      "released": "2026-11-12T00:16:10Z",
-      "release_url": "https://github.com/storytold/designcraft/releases/tag/v0.20.1",
-      "web_zip": "https://github.com/storytold/designcraft/releases/download/v0.20.1/designcraft-web-0.20.1.zip"
+      "version": "v0.22.0",
+      "released": "2026-11-28T21:18:29Z",
+      "release_url": "https://github.com/storytold/designcraft/releases/tag/v0.22.0",
+      "web_zip": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-web-0.22.0.zip"
     },
     "texturecraft": {
       "version": "v0.6.1",
@@ -80,22 +80,22 @@
       "web_zip": "https://github.com/storytold/texturecraft/releases/download/v0.6.1/texturecraft-web-0.6.1.zip"
     },
     "figcraft": {
-      "version": "v0.18.1",
-      "released": "2026-11-12T01:20:50Z",
-      "release_url": "https://github.com/storytold/figcraft/releases/tag/v0.18.1",
-      "web_zip": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-web-0.18.1.zip"
+      "version": "v0.19.0",
+      "released": "2026-11-30T04:08:44Z",
+      "release_url": "https://github.com/storytold/figcraft/releases/tag/v0.19.0",
+      "web_zip": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-web-0.19.0.zip"
     },
     "vectorcraft": {
-      "version": "v0.24.1",
-      "released": "2026-11-12T05:07:34Z",
-      "release_url": "https://github.com/storytold/vectorcraft/releases/tag/v0.24.1",
-      "web_zip": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-web-0.24.1.zip"
+      "version": "v0.25.0",
+      "released": "2026-11-30T07:43:17Z",
+      "release_url": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.0",
+      "web_zip": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-web-0.25.0.zip"
     },
     "effectcraft": {
-      "version": "v0.24.1",
-      "released": "2026-11-12T00:23:40Z",
-      "release_url": "https://github.com/storytold/effectcraft/releases/tag/v0.24.1",
-      "web_zip": "https://github.com/storytold/effectcraft/releases/download/v0.24.1/effectcraft-web-0.24.1.zip"
+      "version": "v0.26.0",
+      "released": "2026-11-29T09:09:26Z",
+      "release_url": "https://github.com/storytold/effectcraft/releases/tag/v0.26.0",
+      "web_zip": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-web-0.26.0.zip"
     },
     "vibeoffice": {
       "version": "v2026.11.22-6657e9",
